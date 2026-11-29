@@ -1,3 +1,7 @@
+## v0.61.0 - 2026-11-29
+### Features
+- c435de1 feat: add disk placement group support ([#64](https://github.com/terraform-yacloud-modules/terraform-yandex-placement-group/pull/64))
+
 ## v0.60.0 - 2026-11-20
 ### Miscellaneous
 - 1237d3e ci: pin bridgecrewio/checkov-action to major tag v12 ([#63](https://github.com/terraform-yacloud-modules/terraform-yandex-placement-group/pull/63))
